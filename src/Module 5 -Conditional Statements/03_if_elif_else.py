@@ -35,11 +35,11 @@ the final 'else' block runs.
 # Example 1: Grading System
 # ==========================================
 score = 85
-if score >= 90:
+if score >= 90:                     # 85 >= 90  flase
     print("Ex 1: Grade A")
-elif score >= 80:
+elif score >= 80:                   # 85 >= 80  true
     print("Ex 1: Grade B")
-elif score >= 70:
+elif score >= 70:                   # 85 >= 70  true
     print("Ex 1: Grade C")
 else:
     print("Ex 1: Grade F")

@@ -58,7 +58,7 @@ print("Example 7 - Default:", getattr(book, "pages", "Not set"))
 
 
 # Example 8: hasattr checks whether an attribute exists.
-print("Example 8 - Has title:", hasattr(book, "title"))
+print("Example 8 - Has title:", hasattr(book, "title")) 
 
 
 # Example 9: del removes an attribute.

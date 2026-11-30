@@ -35,7 +35,7 @@ check passes. Be careful: too much nesting makes code hard to read!
 # ==========================================
 is_logged_in = True
 is_admin = False
-if is_logged_in:
+if is_logged_in: #true
     print("Ex 1: Welcome User.")
     if is_admin:
         print("Ex 1: Admin Panel Access Granted.")
@@ -45,7 +45,7 @@ if is_logged_in:
 # Example 2: Even Number & Divisible by 4
 # ==========================================
 num = 12
-if num % 2 == 0:
+if num % 2 == 0: # 0 == 0 true
     print("Ex 2: Number is even.")
     if num % 4 == 0:
         print("Ex 2: It is also divisible by 4.")

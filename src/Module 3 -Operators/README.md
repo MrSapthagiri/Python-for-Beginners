@@ -76,7 +76,7 @@ These combine assignment with arithmetic.
 | `=` | `x = 5` | Assign `5` to `x` |
 
 
-| `+=` | `x += 3` | `x = x + 3` |
+| `+=` | `x += 3` | `x = x + 3` | 5 = 5+3  5=8
 | `-=` | `x -= 2` | `x = x - 2` |
 | `*=` | `x *= 4` | `x = x * 4` |
 | `/=` | `x /= 2` | `x = x / 2` |
@@ -86,7 +86,7 @@ These combine assignment with arithmetic.
 
 ```python
 x = 10
-x += 5
+x += 5 
 print(x)   # 15
 
 x *= 2
@@ -110,7 +110,7 @@ Comparison operators compare two values and return a boolean result: `True` or `
 
 | Operator | Meaning               |  Example | Result |
 |----------|-----------------------|------- --|--------|
-|   `==`   | Equal to              | `5 == 5` | `True` |    "5" == 5
+|   `==`   | Equal to              | `5 == 5` | `True` |    "5" == 5    
 |   `!=`   | Not equal to          | `5 != 3` | `True` |
 |   `>`    | Greater than          | `8 > 3`  | `True` | 
 |   `<`    | Less than             | `2 < 6`  | `True` |

@@ -12,7 +12,7 @@ from datetime import date, datetime
 
 
 # Example 1: math provides constants and mathematical functions.
-print("Example 1 - Circle circumference:", round(2 * math.pi * 3, 2))
+print("Example 1 - Circle circumference:", round(2 * math.pi * 3, 2))  # 2 * π * 3
 print("Example 1 - Square root:", math.sqrt(144))
 # Output: Example 1 - Circle circumference: 18.85
 # Output: Example 1 - Square root: 12.0

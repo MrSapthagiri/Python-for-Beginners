@@ -202,7 +202,8 @@ Used for text data.
 
 ```python
 name = "Python"
-message = 'Hello, World!'
+message = 'Hello, World!' 
+eamil = "example123@gmail.com"
 print(type(name))
 ```
 

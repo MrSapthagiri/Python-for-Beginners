@@ -28,7 +28,7 @@ print("\n--- Low Level (Basic) ---")
 # ==========================================
 # Example 1: Breaking a 'for' loop
 # ==========================================
-for i in range(5):      3 4 
+for i in range(5):      
     if i == 3:
         print("Ex 1: Hit 3, breaking out!")
         break

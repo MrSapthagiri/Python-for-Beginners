@@ -39,7 +39,7 @@ for i in range(5):
 # ==========================================
 # Example 2: Only printing odd numbers
 # ==========================================
-for i in range(6):
+for i in range(6): 
     if i % 2 == 0:
         continue # Skip even numbers
     print(f"Ex 2: Odd number {i}")

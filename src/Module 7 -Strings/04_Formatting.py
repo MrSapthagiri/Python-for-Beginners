@@ -33,7 +33,7 @@
 # maxsplit : Optional maximum number of splits. Default is -1 (all possible).
 #
 # Example:
-text = "Python Java Selenium"
+text = "Python Java Selenium" 
 print("Example 1 - split():", text.split())
 # Output: ['Python', 'Java', 'Selenium']
 #
@@ -43,9 +43,9 @@ print("Example 2 - split(','):", text.split(","))
 # Output: ['apple', 'banana', 'mango']
 #
 # Example with maxsplit:
-text = "one-two-three-four"
-print("Example 3 - maxsplit:", text.split("-", 2))
-# Output: ['one', 'two', 'three-four']
+text = "one-two-three-four"  # APPLE-BANANA-GRAPH-ORANGES 
+print("Example 3 - maxsplit:", text.split("-", 3))
+# Output: ['one', 'two', 'three-four']  [APPLE  BANANA GRAPH ORANGES]
 #
 # Practical use: parse comma-separated values, split a sentence into words,
 # or separate fields in simple text data.
@@ -68,8 +68,8 @@ print("Example 3 - maxsplit:", text.split("-", 2))
 #
 # Example:
 languages = ["Python", "Java", "TypeScript"]
-print("Example 4 - join():", " | ".join(languages))
-# Output: Python | Java | TypeScript
+print("Example 4 - join():", " * ".join(languages))
+# Output: Python * Java * TypeScript
 #
 # Example with no separator:
 letters = ["P", "y", "t", "h", "o", "n"]
@@ -143,7 +143,7 @@ print("Example 10 - missing text:", text.find("Java"))
 #
 # Search from a particular position:
 text = "banana"
-print("Example 11 - start position:", text.find("a", 2))
+print("Example 11 - start position:", text.find("a", ))
 # Output: 3
 #
 # Practical use: check whether text exists, locate a delimiter, or find the

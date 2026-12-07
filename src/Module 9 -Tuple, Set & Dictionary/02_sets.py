@@ -12,7 +12,7 @@
 # Use set() for an empty set: {} creates an empty dictionary instead.
 #
 # COMMON OPERATIONS
-# - add(value): add one value.
+# - add(value): add one value.  a = { 5, 10} b = {5,9}
 # - remove(value): remove a value; raises KeyError if it is absent.
 # - discard(value): remove a value if present; does nothing if absent.
 # - union(other): values in either set.
@@ -50,7 +50,7 @@ print("\nExample 2 - Unique values:", sorted(numbers))
 
 # Example 3: Create an empty set
 # Explanation: set() creates an empty set; {} creates an empty dictionary.
-empty_set: set[object] = set()
+empty_set: set[object] = set()  
 print("\nExample 3 - Empty set:", empty_set)
 # Output: Example 3 - Empty set: set()
 

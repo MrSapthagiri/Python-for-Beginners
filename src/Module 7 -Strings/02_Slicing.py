@@ -34,6 +34,11 @@
 
 # Program 1: Slice a section using start and stop
 # Explanation: Start is included and stop is excluded.
+
+# index:           0   1   2   3   4   5
+# Character:       P   Y   T   H   O   N
+
+
 text = "Python"
 print("Program 1:", text[1:4])  # yth
 
@@ -64,7 +69,7 @@ print("Program 5:", text[-3:])  # hon
 
 # Program 6: Get characters using a step of 2
 # Explanation: The step selects every second character.
-text = "Python Programming"
+text = "Python Programming" #PTO RGAMN
 print("Program 6:", text[::2])  # Pto rgamn
 
 

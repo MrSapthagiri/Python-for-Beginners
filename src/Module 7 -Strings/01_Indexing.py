@@ -88,7 +88,7 @@ print(repr(text[10]))  # 'd'
 # Explanation: The last positive index is len(text) - 1.
 text = "Automation"
 print("\\nProgram 7 - Using len():")
-print("Length:", len(text))               # 10
+print("Length:", len(text))               # 10 
 print("Last character:", text[len(text) - 1])  # n
 print("Second-last character:", text[len(text) - 2])  # o
 

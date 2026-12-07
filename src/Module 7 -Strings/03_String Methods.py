@@ -1,6 +1,6 @@
 # Module 6: Strings — String_Methods.py
 # =====================================
-#
+#       
 # 1. WHAT ARE STRING METHODS?
 # String methods are built-in operations used to work with text.
 # They can convert letter case, remove whitespace, search, count,
@@ -17,7 +17,7 @@
 #
 # 2. COMMON STRING METHODS
 #
-# upper()       -> converts all letters to uppercase
+# upper()-> converts all letters to uppercase
 # lower()       -> converts all letters to lowercase
 # capitalize()  -> capitalizes the first character and lowercases the rest
 # title()       -> capitalizes the first character of each word

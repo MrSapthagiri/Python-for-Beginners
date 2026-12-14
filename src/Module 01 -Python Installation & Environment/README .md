@@ -138,9 +138,9 @@ Popular Python frameworks include:
 
 Common libraries include:
 
--   NumPy
--   Pandas
--   Matplotlib
+- NumPy
+- Pandas
+- Matplotlib
 
 ## AI / Machine Learning
 

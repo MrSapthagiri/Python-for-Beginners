@@ -137,7 +137,7 @@ Output:
 
 ### Definition
 
-`join()` combines an iterable of strings into one string. The separator is inserted **between** items.
+`join()` combines strings into one string. The separator is inserted **between** them.
 
 ### Syntax
 
@@ -503,7 +503,7 @@ Use `find()` when a missing substring is an expected possibility and you want `-
 
 ### Q1. What is the difference between `split()` and `join()`?
 
-**Answer:** `split()` breaks a string into a list. `join()` combines an iterable of strings into one string using a separator.
+**Answer:** `split()` breaks a string into a list. `join()` combines an interable of strings into one string using a separator.
 
 ### Q2. What does `find()` return if a substring is absent?
 

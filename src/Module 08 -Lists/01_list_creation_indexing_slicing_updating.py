@@ -63,7 +63,7 @@ print("Example 3 - Last color:", colors[-1])
 # Example 4: Get a slice
 # Explanation: The slice starts at index 1 and stops before index 3.
 numbers = [10, 20, 30, 40, 50]
-print("\nExample 4 - Slice:", numbers[1:3])
+print("\nExample 4 - Giri:", numbers[1:3])
 # Output: Example 4 - Slice: [20, 30]
 
 
@@ -121,7 +121,7 @@ print("Example 9 - Original remains:", letters)
 # creates a separate outer list, so changing the copy does not change the
 # original list.
 original = ["pen", "book"]
-same_list = original
+same_list = original 
 separate_list = original.copy()
 same_list[0] = "pencil"
 separate_list[1] = "notebook"

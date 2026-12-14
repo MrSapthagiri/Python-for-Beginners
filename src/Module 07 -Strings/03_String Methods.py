@@ -83,9 +83,9 @@ print(text.count("an"))                 # 2
 
 # Program 6: find() and index()
 # Explanation: find() returns -1 when not found; index() raises ValueError.
-text = "Hello Python"
+text = "Hello Python
 print("\\nProgram 6:")
-print(text.find("Python"))  # 6
+print(text.index("Python"))  # 6
 print(text.find("Java"))    # -1
 print(text.index("Hello"))  # 0
 # print(text.index("Java")) # Uncomment to see ValueError
@@ -95,7 +95,7 @@ print(text.index("Hello"))  # 0
 # Explanation: Replace old text with new text. The optional third argument
 # limits the number of replacements.
 text = "I like Java. Java is popular."
-print("\\nProgram 7:")
+# print("\\nProgram 7:")
 print(text.replace("Java", "Python"))
 print("one one one".replace("one", "two", 1))  # two one one
 
@@ -114,7 +114,7 @@ text = "red,green,blue"
 colors = text.split(",")
 print("\\nProgram 9:")
 print(colors)                  # ['red', 'green', 'blue']
-print(" | ".join(colors))      # red | green | blue
+print(" @@ ".join(colors))      # red | green | blue
 
 
 # Program 10: String checking methods
